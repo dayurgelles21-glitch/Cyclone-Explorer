@@ -1,0 +1,11 @@
+{
+  "name": "Cyclone Explorer",
+  "short_name": "Cyclone Explorer",
+  "description": "Explorador histórico de ciclones tropicales con datos USA de IBTrACS.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071827",
+  "theme_color": "#071827",
+  "icons": []
+}
