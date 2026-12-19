@@ -1,0 +1,1 @@
+En la siguiente etapa conectaremos la descarga y lectura de IBTrACS. Los datos meteorológicos y las posiciones se leerán exclusivamente de campos USA_*; nunca se hará fallback a campos de otras agencias.
