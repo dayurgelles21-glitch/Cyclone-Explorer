@@ -1,1 +1,0 @@
-IBTrACS v04r01 desde 1980 consultado mediante NOAA ERDDAP. Las posiciones y mediciones meteorológicas se leen solo de usa_lat, usa_lon, usa_wind, usa_pres, usa_status y usa_agency. Los campos comunes se usan únicamente para identificar y ordenar ciclones. No hay sustitución por datos de otras agencias.
